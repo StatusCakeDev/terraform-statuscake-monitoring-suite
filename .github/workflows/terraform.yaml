@@ -12,6 +12,7 @@ jobs:
       group: terraform-${{ github.ref }}
       cancel-in-progress: true
     permissions:
+      actions: read
       contents: read
       pull-requests: write
       security-events: write
